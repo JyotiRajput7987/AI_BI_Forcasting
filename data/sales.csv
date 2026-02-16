@@ -1,0 +1,16 @@
+﻿date,product,region,sales,price
+01-01-2023,Laptop,North,120,55000
+02-01-2023,Laptop,North,135,55000
+03-01-2023,Laptop,South,80,55000
+04-01-2023,Laptop,South,70,55000
+05-01-2023,Laptop,East,95,55000
+01-01-2023,Phone,North,200,20000
+02-01-2023,Phone,South,180,20000
+03-01-2023,Phone,East,160,20000
+04-01-2023,Phone,West,210,20000
+05-01-2023,Phone,West,230,20000
+01-01-2023,Tablet,West,90,30000
+02-01-2023,Tablet,West,95,30000
+03-01-2023,Tablet,North,110,30000
+04-01-2023,Tablet,North,130,30000
+05-01-2023,Tablet,South,85,30000
